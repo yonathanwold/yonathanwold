@@ -1,8 +1,10 @@
-<img src="assets/topographic-banner.jpg" alt="Illustrated contour map with a blue river and rising sun" width="660">
-
 # Hey, I’m Yonathan
 
 I’m a computer science student at George Mason University. I like building tools that help people follow the thread behind an alert, a course plan, or a claim.
+
+<p align="center">
+  <img src="assets/topographic-banner.jpg" alt="Illustrated contour map with a blue river and rising sun" width="660">
+</p>
 
 ## Selected projects
 
