@@ -4,22 +4,10 @@ I'm a computer science student at George Mason University. I build tools that ma
 
 ## Selected projects
 
-### [SignalWake](https://github.com/yonathanwold/SignalWake)
+**[SignalWake](https://github.com/yonathanwold/SignalWake)** maps public weather and hazard observations with source labels and repeatable demo fixtures. [Run locally](https://github.com/yonathanwold/SignalWake#run-locally) · [Architecture](https://github.com/yonathanwold/SignalWake/blob/main/docs/architecture.md)
 
-Maps public weather and hazard observations. Each event carries a source label, and local fixtures make sample scenarios repeatable.
+**[Path B](https://github.com/yonathanwold/Path-B)** shows how a disrupted course changes a college plan and compares ways to recover. [Sample scenario](https://github.com/yonathanwold/Path-B#primary-demo) · [Run locally](https://github.com/yonathanwold/Path-B#run-locally)
 
-[Run locally](https://github.com/yonathanwold/SignalWake#run-locally) · [Architecture](https://github.com/yonathanwold/SignalWake/blob/main/docs/architecture.md)
-
-### [Path B](https://github.com/yonathanwold/Path-B)
-
-Stress-tests a college plan by tracing how a disrupted course changes later terms and comparing ways to recover.
-
-[Sample scenario](https://github.com/yonathanwold/Path-B#primary-demo) · [Run locally](https://github.com/yonathanwold/Path-B#run-locally)
-
-### [Tacitus](https://github.com/yonathanwold/Tacitus)
-
-A HooHacks 2026 team project for comparing claims across sources. I built Express routes and controllers, added MongoDB persistence, and wrote the Fact Check controller.
-
-[Team submission and walkthrough](https://devpost.com/software/tacitus)
+**[Tacitus](https://github.com/yonathanwold/Tacitus)** compares claims across sources. I built Express routes and controllers, added MongoDB persistence, and wrote the Fact Check controller. [HooHacks 2026 team submission](https://devpost.com/software/tacitus)
 
 [LinkedIn](https://www.linkedin.com/in/yonathan-woldemedhin)
