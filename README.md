@@ -1,1 +1,3 @@
-[LinkedIn](https://www.linkedin.com/in/yonathan-woldemedhin) · [SignalWake architecture](https://github.com/yonathanwold/SignalWake/blob/main/docs/architecture.md) · [Path B walkthrough](https://github.com/yonathanwold/Path-B#primary-demo) · [Tacitus team submission](https://devpost.com/software/tacitus)
+I'm Yonathan, a CS student at George Mason and a research software engineer working on data provenance tooling.
+
+Previously interned in software engineering and AI engineering. Mostly writing Python, Rust, TypeScript, and Java.
